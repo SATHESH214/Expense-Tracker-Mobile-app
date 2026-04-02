@@ -1,0 +1,15 @@
+# Frontend
+expense-tracker/node_modules/
+expense-tracker/.expo/
+expense-tracker/dist/
+
+# Backend
+expense-tracker-backend/venv/
+expense-tracker-backend/__pycache__/
+expense-tracker-backend/uploads/
+expense-tracker-backend/.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
